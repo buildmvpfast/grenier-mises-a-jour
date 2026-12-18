@@ -1,0 +1,10 @@
+{
+  "version": "1.2.0",
+  "file": "grenier-1.2.0.asar",
+  "sha256": "3fa687128d6ea5a1226800cebee420ea7ea256c80d2eaf01a54a59acf91c977b",
+  "sig": "4nJjXi1oWSe8JKa57FHr9FdGaxx8DyDbiMkRbcO8AwfUxzSHYOe78ZFBpqOuPJffYQ9obPxDh/MP+TExvHGGAg==",
+  "minShell": "1.2.0",
+  "notes": "Notes secrètes chiffrées et mises à jour automatiques.",
+  "date": "2026-12-18T14:21:43.936Z",
+  "download": "https://github.com/buildmvpfast/grenier-mises-a-jour"
+}
