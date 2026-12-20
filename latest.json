@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "file": "grenier-1.2.0.asar",
-  "sha256": "3fa687128d6ea5a1226800cebee420ea7ea256c80d2eaf01a54a59acf91c977b",
-  "sig": "4nJjXi1oWSe8JKa57FHr9FdGaxx8DyDbiMkRbcO8AwfUxzSHYOe78ZFBpqOuPJffYQ9obPxDh/MP+TExvHGGAg==",
+  "version": "1.2.1",
+  "file": "grenier-1.2.1.asar",
+  "sha256": "7356c83908151db3becd09c6d1ae168d0c270b4a34fd6b982b43d6c2643c34ea",
+  "sig": "QN7a9vOr35pUAmxoyZzNslIn6fLh/tOcQI0oH7IqSb43YojDScg9IIdruAP7NIEFoT33oDiddkUaBg87MjTDDQ==",
   "minShell": "1.2.0",
-  "notes": "Notes secrètes chiffrées et mises à jour automatiques.",
-  "date": "2026-12-18T14:21:43.936Z",
+  "notes": "Retrouve ta clé API Google sur tes autres Mac, avec le mot de passe de tes notes secrètes.",
+  "date": "2026-12-20T15:11:45.068Z",
   "download": "https://github.com/buildmvpfast/grenier-mises-a-jour"
 }
